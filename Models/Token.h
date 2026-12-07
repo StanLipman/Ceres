@@ -17,9 +17,9 @@ struct Token {
     SourceLocation location;
     bool operator==(const Token& token) const
     {
-        return this->kind == token.kind &&
-               this->text == token.text &&
-               this->location == token.location;
+        return this->kind == token.kind
+            && this->text == token.text
+            && this->location == token.location;
     };
 };
 

@@ -28,7 +28,6 @@ std::shared_ptr<ExpressionAstNode> ExpressionParser::ParseExpression() const
         typeOrAutoAstNode = autoAstNode;
     }
 
-
     Token variableNameIdentifierToken;
     if (!parser->TryGetNextTokenOrError(TokenKind::identifier, variableNameIdentifierToken))
         return nullptr;

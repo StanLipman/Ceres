@@ -87,7 +87,7 @@ add_executable(Ceres
         Passes/TypeChecks/ExpressionStatementTypeChecker.h
         Models/Ast/AutoAstNode.cpp
         Models/Ast/AutoAstNode.h
-        Passes/AutoResolver.h
+        Passes/TypeAutoResolver.h
         Passes/SemanticChecks/MethodHasTransmitStatementChecker.cpp
         Passes/SemanticChecks/MethodHasTransmitStatementChecker.h
 )
