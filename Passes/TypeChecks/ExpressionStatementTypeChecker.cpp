@@ -1,7 +1,7 @@
 #include "ExpressionStatementTypeChecker.h"
 
 #include "Models/Ast/ExpressionAstNode.h"
-#include "Passes/AutoResolver.h"
+#include "Passes/TypeAutoResolver.h"
 #include "Passes/TypeChecker.h"
 
 void ExpressionStatementTypeChecker::ValidateVariableDeclarationStatement(CompilerContext* compilerContext, const std::shared_ptr<Scope>& scope, const VariableDeclarationAstNode& variableDeclarationAstNode)
@@ -17,7 +17,7 @@ void ExpressionStatementTypeChecker::ValidateVariableDeclarationStatement(Compil
     else
     {
         assert(std::dynamic_pointer_cast<AutoAstNode>(variableDeclarationAstNode.type) != nullptr);
-        typeType = AutoResolver::ResolveType(scope, variableDeclarationAstNode);
+        typeType = TypeAutoResolver::ResolveType(scope, variableDeclarationAstNode);
     }
     assert(typeType != nullptr); // Should have been handled in DeclarationResolver.h
 

@@ -2,7 +2,7 @@
 #include <memory>
 
 #include "AstVisitor.h"
-#include "AutoResolver.h"
+#include "TypeAutoResolver.h"
 #include "Models/Ast/AutoAstNode.h"
 #include "Models/Ast/DocumentAstNode.h"
 #include "Models/Ast/TransmitAstNode.h"
@@ -181,7 +181,7 @@ public:
         assert(autoAstNode != nullptr);
         assert(!autoAstNode->token.text.empty());
 
-        const auto& resolvedType = AutoResolver::ResolveType(currentScope, *variableDeclarationAstNode);
+        const auto& resolvedType = TypeAutoResolver::ResolveType(currentScope, *variableDeclarationAstNode);
         assert(resolvedType != nullptr);
 
         variableSymbol->type = resolvedType;

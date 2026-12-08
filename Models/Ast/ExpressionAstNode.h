@@ -6,7 +6,7 @@
 #include "VariableAstNode.h"
 #include "Models/Token.h"
 
-class ExpressionAstNode: public AstNode
+class ExpressionAstNode : public AstNode
 {
 public:
     Token token = EmptyToken;
@@ -21,7 +21,7 @@ public:
     std::shared_ptr<AstNode> value;
 };
 
-class VariableDeclarationAstNode: public ExpressionAstNode
+class VariableDeclarationAstNode : public ExpressionAstNode
 {
 public:
     std::string name;

@@ -8,7 +8,7 @@
 #include "Models/Types/Type.h"
 
 // As this name can be confusing: this is supposed to resolve the types for all the variables that use auto
-class AutoResolver
+class TypeAutoResolver
 {
 public:
     static std::shared_ptr<Type> ResolveType(const std::shared_ptr<Scope>& scope, const VariableDeclarationAstNode& variableDeclarationAstNode)
