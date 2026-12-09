@@ -39,7 +39,7 @@ std::shared_ptr<ExpressionAstNode> ExpressionParser::ParseVariableDeclarationExp
 
     Token assignToken;
     if (!parser->TryGetNextTokenOrError(TokenKind::assign, assignToken))
-        return nullptr; // TODO: Add support for uninitialized vars that get assigned later
+        return nullptr; // TODO: Add support for uninitialized vars that get assigned later https://github.com/StanLipman/Ceres/issues/37
 
     variableDeclarationAstNode->initializer = ParseAssignValueAstNode();
     assert(variableDeclarationAstNode->initializer !=  nullptr);
